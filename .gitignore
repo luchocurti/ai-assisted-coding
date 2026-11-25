@@ -1,0 +1,23 @@
+# Build artifacts
+Claude/snake/build/
+Copilot/bin/
+Copilot/build/
+*.d
+*.o
+
+# Executable files
+Claude/snake/snake
+Copilot/bin/main
+
+# Backup / OS
+*~
+*.swp
+.DS_Store
+Thumbs.db
+
+# Visual Studio / IDE
+.vscode/
+Makefile.user
+*.log
+*.code-workspace
+
