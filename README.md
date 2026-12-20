@@ -1,57 +1,140 @@
-Title: AI-Assisted Coding Tutorial
+# AI-Assisted Coding Tutorial
 
-Video: https://youtu.be/wlpBCazAY9Q
+A hands-on exploration of AI-assisted software development, covering AI coding assistants, agentic workflows, automated code reviews, prompt engineering, and developer productivity tools.
 
-Article: https://www.freecodecamp.org/news/how-to-become-an-expert-in-ai-assisted-coding-a-handbook-for-developers/
+This repository contains my personal notes, experiments, and learnings while following the tutorial and its accompanying handbook.
 
-Contents:
-- 0:00:00 - Introduction to AI-Assisted Development
-- 0:00:42 - Core Fundamentals: Tokens, Context Windows, and Hallucinations
-- 0:05:48 - When to Use AI vs. When to Code Manually
-- 0:06:57 - Setting Up GitHub Copilot in VS Code
-- 0:09:42 - Copilot Pricing and Plans
-- 0:10:18 - First Steps: Ghost Text and Code Completions
-- 0:13:40 - Pro Tip: The Neighboring Tabs Trick
-- 0:15:52 - Practice Exercise: Building a To-Do App
-- 0:17:15 - Interaction Modes: Ask, Edit, and Agent Mode
-- 0:21:44 - Agent Mode: Building a Full REST API Autonomously
-- 0:24:52 - Repository Customization with Instruction Files
-- 0:26:34 - Using Participants and Slash Commands
-- 0:28:34 - Automated Code Reviews with CodeRabbit
-- 0:30:57 - Setting Up CodeRabbit for GitHub Repositories
-- 0:32:03 - Simulating Real-World PR Reviews and Security Fixes
-- 0:37:33 - Chatting with AI Directly in Pull Requests
-- 0:41:12 - Configuring CodeRabbit Behaviors (.yaml)
-- 0:41:58 - Local Reviews via the CodeRabbit CLI
+## 📚 Learning Resources
 
-    - 1.01.02
+| Resource | Link |
+|---|---|
+| 🎥 Video Tutorial | [AI-Assisted Coding Tutorial](https://youtu.be/wlpBCazAY9Q) |
+| 📖 Accompanying Article | [How to Become an Expert in AI-Assisted Coding: A Handbook for Developers](https://www.freecodecamp.org/news/how-to-become-an-expert-in-ai-assisted-coding-a-handbook-for-developers/) |
 
-- 0:48:13 - Powerful Terminal AI: Claude Code vs. Gemini CLI
-- 0:49:12 - Claude Code: Reasoning, Thinking Modes, and Fixes
-- 0:53:02 - Gemini CLI: Million-Token Context and Multimodal Features
-- 0:57:01 - OpenClaw: Your Open-Source Personal AI Assistant
-- 1:01:01 - Automating Tasks with Cron Jobs and Desktop Actions
-- 1:03:33 - Orchestrating Your AI Workflow
-- 1:08:27 - Model Context Protocol (MCP): Giving AI Real-World Tools
-- 1:12:40 - AI Code Quality and Security Essentials
-- 1:15:03 - The Formula for Better Prompt Engineering
-- 1:16:13 - Course Recap and Final Resources
+## 📋 Video Contents
 
-Tools: GitHub Copilot, CodeRabbit, Anthropic's Claude Code, Gemini CLI, OpenClaw
+| Timestamp | Topic |
+|---|---|
+| [00:00](https://youtu.be/wlpBCazAY9Q?t=0) | Introduction to AI-Assisted Development |
+| [00:42](https://youtu.be/wlpBCazAY9Q?t=42) | Core Fundamentals: Tokens, Context Windows, and Hallucinations |
+| [05:48](https://youtu.be/wlpBCazAY9Q?t=348) | When to Use AI vs. When to Code Manually |
+| [06:57](https://youtu.be/wlpBCazAY9Q?t=417) | Setting Up GitHub Copilot in VS Code |
+| [09:42](https://youtu.be/wlpBCazAY9Q?t=582) | Copilot Pricing and Plans |
+| [10:18](https://youtu.be/wlpBCazAY9Q?t=618) | First Steps: Ghost Text and Code Completions |
+| [13:40](https://youtu.be/wlpBCazAY9Q?t=820) | Pro Tip: The Neighboring Tabs Trick |
+| [15:52](https://youtu.be/wlpBCazAY9Q?t=952) | Practice Exercise: Building a To-Do App |
+| [17:15](https://youtu.be/wlpBCazAY9Q?t=1035) | Interaction Modes: Ask, Edit, and Agent Mode |
+| [21:44](https://youtu.be/wlpBCazAY9Q?t=1304) | Agent Mode: Building a Full REST API Autonomously |
+| [24:52](https://youtu.be/wlpBCazAY9Q?t=1492) | Repository Customization with Instruction Files |
+| [26:34](https://youtu.be/wlpBCazAY9Q?t=1594) | Using Participants and Slash Commands |
+| [28:34](https://youtu.be/wlpBCazAY9Q?t=1714) | Automated Code Reviews with CodeRabbit |
+| [30:57](https://youtu.be/wlpBCazAY9Q?t=1857) | Setting Up CodeRabbit for GitHub Repositories |
+| [32:03](https://youtu.be/wlpBCazAY9Q?t=1923) | Simulating Real-World PR Reviews and Security Fixes |
+| [37:33](https://youtu.be/wlpBCazAY9Q?t=2253) | Chatting with AI Directly in Pull Requests |
+| [41:12](https://youtu.be/wlpBCazAY9Q?t=2472) | Configuring CodeRabbit Behaviors (.yaml) |
+| [41:58](https://youtu.be/wlpBCazAY9Q?t=2518) | Local Reviews via the CodeRabbit CLI |
+| [48:13](https://youtu.be/wlpBCazAY9Q?t=2893) | Powerful Terminal AI: Claude Code vs. Gemini CLI |
+| [49:12](https://youtu.be/wlpBCazAY9Q?t=2952) | Claude Code: Reasoning, Thinking Modes, and Fixes |
+| [53:02](https://youtu.be/wlpBCazAY9Q?t=3182) | Gemini CLI: Million-Token Context and Multimodal Features |
+| [57:01](https://youtu.be/wlpBCazAY9Q?t=3421) | OpenClaw: Your Open-Source Personal AI Assistant |
+| [01:01:01](https://youtu.be/wlpBCazAY9Q?t=3661) | Automating Tasks with Cron Jobs and Desktop Actions |
+| [01:03:33](https://youtu.be/wlpBCazAY9Q?t=3813) | Orchestrating Your AI Workflow |
+| [01:08:27](https://youtu.be/wlpBCazAY9Q?t=4107) | Model Context Protocol (MCP): Giving AI Real-World Tools |
+| [01:12:40](https://youtu.be/wlpBCazAY9Q?t=4360) | AI Code Quality and Security Essentials |
+| [01:15:03](https://youtu.be/wlpBCazAY9Q?t=4503) | The Formula for Better Prompt Engineering |
+| [01:16:13](https://youtu.be/wlpBCazAY9Q?t=4573) | Course Recap and Final Resources |
 
-Others: ChatGPT, Grok
+## 🛠️ Tools & Technologies
 
-Key terms: Tokens, Context Windows, Hallucinations, Prompts, Agents
+### Main Tools
 
-Summary:
-    GitHub Copilot
-        Code Completions
-        Chat window
-            -> Ask (generic) & Agent (edit)
-            -> @Chat participants & /Slash Commands
-        .github/copilot-instructions.md -> Fill it or run /init
-    CodeRabbit
-        auto review Pull requests
-    Claude Code
-    Gemini CLI
-    OpenClaw
+| Tool | Purpose |
+|---|---|
+| [GitHub Copilot](https://github.com/features/copilot) | AI-assisted coding, code completions, chat, and agentic development. |
+| [CodeRabbit](https://www.coderabbit.ai/) | AI-powered code reviews and pull request analysis. |
+| [Claude Code](https://www.anthropic.com/claude-code) | Agentic coding assistant for terminal-based development. |
+| [Antigravity CLI](https://antigravity.google/) | Terminal-based AI development assistant (`agy`). |
+| [OpenClaw](https://openclaw.ai/) | Open-source, self-hosted personal AI assistant. |
+
+### Other AI Tools
+
+- [ChatGPT](https://chatgpt.com/)
+- [Gemini](https://gemini.google.com/)
+- [Grok](https://grok.com/)
+
+## 📝 Key Concepts
+
+- **Tokens:** The basic units of text processed by language models.
+- **Context Windows:** The amount of information a model can consider during an interaction.
+- **Hallucinations:** Incorrect or fabricated information generated by AI models.
+- **Prompt Engineering:** Structuring instructions to obtain more useful and reliable AI responses.
+- **AI Agents:** Systems that use AI models and tools to perform tasks autonomously.
+- **Model Context Protocol (MCP):** A standard for connecting AI applications with external tools and data sources.
+
+## 💡 Key Takeaways & Notes
+
+### GitHub Copilot
+
+- **Code Completions:** Context-aware code suggestions (Ghost Text).
+- **Chat:** Interact with AI directly within VS Code.
+  - `Ask`: Ask questions and get explanations without directly modifying files.
+  - `Edit`: Request changes to existing code.
+  - `Agent`: Delegate multi-step development tasks to an AI agent.
+- **Chat Participants:** Use `@` to interact with specialized participants.
+- **Slash Commands:** Use `/` commands to trigger predefined workflows.
+- **Repository Instructions:** Customize Copilot's behavior using `.github/copilot-instructions.md`.
+  - Create or initialize instructions using `/init`.
+
+### CodeRabbit
+
+- Automated code reviews for GitHub pull requests.
+- Identifies potential bugs, security issues, and code quality problems.
+- Supports interactive discussions directly within pull requests.
+- Configurable through YAML configuration files.
+- Local code reviews through the CodeRabbit CLI.
+
+### Claude Code
+
+- Terminal-based AI coding agent.
+- Supports reasoning and extended thinking capabilities.
+- Can analyze codebases, implement changes, and help diagnose and fix issues.
+- Only the desktop application is free.
+
+### Gemini CLI / Antigravity CLI
+
+- Terminal-based AI development assistant.
+- Large context windows and multimodal capabilities.
+- Antigravity CLI can be invoked using the `agy` command.
+
+### OpenClaw
+
+- Open-source, self-hosted personal AI assistant.
+- Runs on your own computer or infrastructure.
+- Can interact with external tools and perform tasks autonomously.
+- Supports task automation, scheduled jobs, and desktop interactions.
+
+## 🔬 Experiments
+
+This repository is intended to be a practical playground rather than just a collection of notes.
+
+Planned areas of exploration:
+
+- [ ] Experiment with GitHub Copilot code completions.
+- [ ] Compare Copilot Ask, Edit, and Agent modes.
+- [ ] Build a small application using AI-assisted development.
+- [ ] Configure repository-specific AI instructions.
+- [ ] Experiment with automated code reviews using CodeRabbit.
+- [ ] Explore Claude Code and Antigravity CLI.
+- [ ] Experiment with OpenClaw and task automation.
+- [ ] Explore MCP integrations.
+- [ ] Evaluate AI-generated code quality, security, and maintainability.
+
+## ⚠️ Disclaimer
+
+This repository is an independent collection of personal notes, experiments, and learning materials inspired by the resources linked above.
+
+All trademarks, product names, and third-party resources belong to their respective owners. This repository is not affiliated with or endorsed by freeCodeCamp or the developers of the tools mentioned.
+
+---
+
+**Happy coding!** 🚀
